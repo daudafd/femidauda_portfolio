@@ -1,33 +1,27 @@
-name: Deploy Portfolio to cPanel (FTP)
+name: Deploy Portfolio
 
 on:
   push:
-    branches: [main]
+    branches: [ main ]
   workflow_dispatch:
 
 jobs:
   deploy:
     runs-on: ubuntu-latest
     steps:
-      - name: Check out repository
+      - name: Checkout repository
         uses: actions/checkout@v4
 
-      - name: Upload site files over FTP
+      - name: Upload Portfolio via FTP
         uses: SamKirkland/FTP-Deploy-Action@v4.3.5
         with:
           server: ${{ secrets.FTP_HOST }}
           username: ${{ secrets.FTP_USERNAME }}
           password: ${{ secrets.FTP_PASSWORD }}
+          server-dir: ${{ secrets.FTP_DIR }}
           protocol: ftp
           port: 21
-          localdir: ./
-          # FTP_DIR "/" = the FTP account home folder; set the cPanel FTP account
-          # Directory to the subdomain root so home = femidauda.kosibound.com root
-          remotedir: ${{ secrets.FTP_DIR }}
+          dangerous-clean-slate: false
           exclude: |
-            **/.git*
-            **/.github*
-            README.md
-            .gitignore
-            *.zip
-          verbose: true
+            **/.git/**
+            **/.github/**
