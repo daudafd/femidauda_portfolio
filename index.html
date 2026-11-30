@@ -1,0 +1,632 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Femi Daniel Dauda — Technical Business Analyst</title>
+<meta name="description" content="Portfolio of Femi Daniel Dauda: Technical Business Analyst bridging business requirements and technology delivery. MSc Management with Digital Marketing, University of Hertfordshire; 7+ years software engineering experience.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%230B3C5D'/%3E%3Ctext x='16' y='22' font-family='Arial,sans-serif' font-size='16' font-weight='700' fill='%23F4B400' text-anchor='middle'%3EFD%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@500;600;700&family=Open+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --navy:#0B3C5D; --navy-deep:#082C44; --navy-soft:#15537E;
+  --gold:#F4B400; --gold-soft:#FBE7A6;
+  --bg:#F5F7FA; --card:#FFFFFF; --ink:#1C2733; --muted:#51606E; --line:#DCE4EB;
+  --radius:14px;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{font-family:'Open Sans',Arial,sans-serif;color:var(--ink);background:var(--bg);line-height:1.6;font-size:16px}
+h1,h2,h3,h4{font-family:'Poppins',Arial,sans-serif;color:var(--navy);line-height:1.25}
+a{color:var(--navy-soft);text-decoration:none}
+a:hover{text-decoration:underline}
+img{max-width:100%}
+.wrap{max-width:1120px;margin:0 auto;padding:0 24px}
+section{padding:72px 0}
+.eyebrow{font-family:'Poppins',sans-serif;font-weight:600;font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:var(--gold);margin-bottom:10px}
+.section-title{font-size:30px;font-weight:700;margin-bottom:8px}
+.section-lead{color:var(--muted);max-width:680px;margin-bottom:36px}
+
+/* ===== Navigation ===== */
+.nav{position:sticky;top:0;z-index:50;background:rgba(11,60,93,.97);backdrop-filter:blur(6px);border-bottom:1px solid rgba(255,255,255,.12)}
+.nav-inner{max-width:1120px;margin:0 auto;padding:14px 24px;display:flex;align-items:center;justify-content:space-between;gap:16px}
+.brand{font-family:'Poppins',sans-serif;font-weight:700;color:#fff;font-size:17px;letter-spacing:.02em}
+.brand span{color:var(--gold)}
+.nav-links{display:flex;gap:22px;list-style:none;align-items:center}
+.nav-links a{color:#DCE7F0;font-size:14.5px;font-weight:600}
+.nav-links a:hover{color:var(--gold);text-decoration:none}
+.nav-cta{background:var(--gold);color:var(--navy-deep)!important;padding:8px 16px;border-radius:999px;font-size:13.5px}
+.nav-toggle{display:none;background:none;border:1px solid rgba(255,255,255,.35);border-radius:8px;padding:8px 10px;cursor:pointer}
+.nav-toggle svg{display:block}
+
+/* ===== Hero ===== */
+.hero{background:linear-gradient(160deg,var(--navy-deep) 0%,var(--navy) 55%,var(--navy-soft) 100%);color:#fff;padding:88px 0 80px}
+.hero-grid{display:grid;grid-template-columns:1.55fr 1fr;gap:48px;align-items:center}
+.hero .kicker{display:inline-flex;align-items:center;gap:8px;background:rgba(244,180,0,.14);border:1px solid rgba(244,180,0,.45);color:var(--gold-soft);font-family:'Poppins',sans-serif;font-size:13px;font-weight:600;padding:6px 14px;border-radius:999px;margin-bottom:22px}
+.hero h1{color:#fff;font-size:42px;font-weight:700;margin-bottom:16px}
+.hero h1 .accent{color:var(--gold)}
+.hero p.tagline{font-size:17px;color:#D6E4EF;max-width:560px;margin-bottom:28px}
+.hero-actions{display:flex;flex-wrap:wrap;gap:14px;margin-bottom:34px}
+.btn{display:inline-flex;align-items:center;gap:9px;font-family:'Poppins',sans-serif;font-weight:600;font-size:14.5px;padding:12px 22px;border-radius:10px;cursor:pointer;border:1px solid transparent}
+.btn-gold{background:var(--gold);color:var(--navy-deep)}
+.btn-gold:hover{background:#ffc526;text-decoration:none}
+.btn-ghost{background:transparent;color:#fff;border-color:rgba(255,255,255,.4)}
+.btn-ghost:hover{border-color:var(--gold);color:var(--gold);text-decoration:none}
+.hero-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.stat{background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.14);border-radius:12px;padding:16px 18px}
+.stat b{display:block;font-family:'Poppins',sans-serif;font-size:24px;color:var(--gold)}
+.stat span{font-size:12.5px;color:#C6D8E6}
+.profile-card{background:#fff;border-radius:18px;padding:30px 26px;color:var(--ink);box-shadow:0 24px 60px rgba(4,28,45,.35)}
+.avatar{width:88px;height:88px;border-radius:50%;background:var(--navy);color:var(--gold);display:flex;align-items:center;justify-content:center;font-family:'Poppins',sans-serif;font-weight:700;font-size:30px;margin:0 auto 16px}
+.profile-card h3{text-align:center;font-size:20px}
+.profile-card .role{text-align:center;color:var(--navy-soft);font-weight:600;font-size:14px;margin:6px 0 18px}
+.profile-row{display:flex;gap:10px;align-items:flex-start;padding:9px 0;border-top:1px solid var(--line);font-size:13.5px}
+.profile-row svg{flex:0 0 18px;margin-top:3px}
+.profile-row b{display:block;color:var(--navy);font-size:12px;text-transform:uppercase;letter-spacing:.06em}
+
+/* ===== About ===== */
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:44px;align-items:start}
+.about-text p{margin-bottom:16px;color:var(--ink)}
+.about-text .lead{font-size:17.5px;color:var(--navy)}
+.pill-list{display:flex;flex-wrap:wrap;gap:10px;margin-top:14px}
+.pill{background:#fff;border:1px solid var(--line);border-radius:999px;padding:7px 15px;font-size:13.5px;font-weight:600;color:var(--navy)}
+.about-side{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:26px}
+.about-side h4{font-size:16px;margin-bottom:14px}
+.fact{display:flex;gap:14px;padding:12px 0;border-top:1px solid var(--line)}
+.fact:first-of-type{border-top:none}
+.fact .ico{flex:0 0 38px;height:38px;border-radius:10px;background:var(--bg);display:flex;align-items:center;justify-content:center}
+.fact b{display:block;font-size:14px}
+.fact span{font-size:13px;color:var(--muted)}
+
+/* ===== Skills ===== */
+.skills-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:22px}
+.skill-card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:26px}
+.skill-card h3{font-size:17px;display:flex;align-items:center;gap:11px;margin-bottom:14px}
+.skill-card h3 .ico{width:38px;height:38px;border-radius:10px;background:var(--navy);display:flex;align-items:center;justify-content:center;flex:0 0 38px}
+.skill-card ul{list-style:none}
+.skill-card li{padding:7px 0 7px 22px;position:relative;border-top:1px solid var(--line);font-size:14.5px;color:var(--ink)}
+.skill-card li::before{content:"";position:absolute;left:4px;top:15px;width:8px;height:8px;border-radius:2px;background:var(--gold)}
+.skill-card li:first-of-type{border-top:none}
+
+/* ===== Experience timeline ===== */
+.tl{display:grid;grid-template-columns:160px 30px 1fr;column-gap:18px}
+.tl-item{display:contents}
+.tl-time{font-family:'Poppins',sans-serif;font-size:13.5px;font-weight:600;color:var(--navy);text-align:right;padding:4px 0 26px}
+.tl-axis{position:relative;display:flex;justify-content:center}
+.tl-axis::before{content:"";width:2px;background:var(--line);position:absolute;top:6px;bottom:-6px}
+.tl-dot{width:14px;height:14px;border-radius:50%;background:var(--gold);border:3px solid var(--navy);position:relative;z-index:1;margin-top:5px}
+.tl-body{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:22px 24px;margin-bottom:26px}
+.tl-body h3{font-size:17px}
+.tl-body .meta{font-size:13.5px;color:var(--navy-soft);font-weight:600;margin:4px 0 12px}
+.tl-body ul{margin-left:18px;font-size:14.5px;color:var(--ink)}
+.tl-body li{margin-bottom:7px}
+
+/* ===== Projects ===== */
+.filters{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:30px}
+.filter-btn{font-family:'Poppins',sans-serif;font-size:13.5px;font-weight:600;padding:8px 18px;border-radius:999px;border:1px solid var(--line);background:#fff;color:var(--muted);cursor:pointer}
+.filter-btn.active{background:var(--navy);color:#fff;border-color:var(--navy)}
+.projects-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:22px}
+.project-card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:24px;display:flex;flex-direction:column}
+.project-top{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-bottom:12px}
+.cat-tag{font-family:'Poppins',sans-serif;font-size:11.5px;font-weight:600;letter-spacing:.05em;padding:5px 12px;border-radius:999px;text-transform:uppercase}
+.cat-ba{background:#FBE7A6;color:#6B4E00}
+.cat-dev{background:#E2EEF7;color:var(--navy)}
+.project-card h3{font-size:16.5px;margin-bottom:8px}
+.project-card p{font-size:14px;color:var(--muted);margin-bottom:14px}
+.project-meta{font-size:13px;color:var(--navy-soft);font-weight:600;margin-bottom:12px}
+.tag-row{display:flex;flex-wrap:wrap;gap:8px;margin-top:auto;padding-top:12px;border-top:1px solid var(--line)}
+.tag-row span{font-size:12px;background:var(--bg);border:1px solid var(--line);border-radius:6px;padding:4px 10px;color:var(--navy)}
+.project-links{margin-top:12px;font-size:13.5px;font-weight:600}
+.project-links a{display:inline-block;margin-right:18px;margin-top:4px}
+
+/* ===== Education & certifications ===== */
+.edu-grid{display:grid;grid-template-columns:1.2fr 1fr;gap:26px}
+.edu-col{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:26px}
+.edu-col h3{font-size:17px;margin-bottom:18px}
+.edu-item{padding:14px 0;border-top:1px solid var(--line)}
+.edu-item:first-of-type{border-top:none}
+.edu-item b{display:block;font-size:15px;color:var(--navy)}
+.edu-item .org{display:block;font-size:13.5px;font-weight:600;color:var(--navy-soft)}
+.edu-item .dates{display:block;font-size:12.5px;color:var(--muted);margin-top:2px}
+.edu-item p{font-size:13.5px;color:var(--muted);margin-top:6px}
+.cert-list{list-style:none}
+.cert-list li{padding:11px 0 11px 30px;position:relative;border-top:1px solid var(--line);font-size:14px}
+.cert-list li:first-of-type{border-top:none}
+.cert-list li::before{content:"";position:absolute;left:2px;top:16px;width:14px;height:14px;border-radius:50%;background:var(--gold-soft)}
+.cert-list li b{color:var(--navy)}
+.cert-note{font-size:12.5px;color:var(--muted)}
+
+/* ===== Contact ===== */
+.contact{background:linear-gradient(160deg,var(--navy-deep),var(--navy));color:#fff;padding:68px 0}
+.contact .section-title{color:#fff}
+.contact .section-lead{color:#C9D9E6}
+.contact-grid{display:grid;grid-template-columns:1.3fr 1fr;gap:36px;align-items:center}
+.contact-actions{display:flex;flex-wrap:wrap;gap:14px}
+.contact-card{background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.16);border-radius:var(--radius);padding:24px}
+.contact-card a{display:flex;gap:12px;align-items:center;color:#E4EEF5;padding:10px 0;font-size:14.5px}
+footer{background:var(--navy-deep);color:#9FB8C9;font-size:13px;padding:22px 0;text-align:center}
+
+/* ===== Responsive ===== */
+@media (max-width:880px){
+  .hero-grid,.about-grid,.edu-grid,.contact-grid{grid-template-columns:1fr}
+  .skills-grid,.projects-grid{grid-template-columns:1fr}
+  .hero h1{font-size:32px}
+  .nav-links{display:none;position:absolute;top:100%;left:0;right:0;background:var(--navy-deep);flex-direction:column;padding:16px 24px;gap:14px;border-bottom:1px solid rgba(255,255,255,.15)}
+  .nav-links.open{display:flex}
+  .nav-toggle{display:block}
+  .tl{grid-template-columns:1fr;column-gap:0}
+  .tl-time{text-align:left;padding-bottom:6px}
+  .tl-axis{display:none}
+  .tl-body{margin-bottom:20px}
+  section{padding:52px 0}
+}
+</style>
+</head>
+<body>
+
+<!-- ===== Navigation ===== -->
+<header class="nav">
+  <div class="nav-inner">
+    <a class="brand" href="#top">Femi <span>Dauda</span></a>
+    <button class="nav-toggle" id="navToggle" aria-label="Toggle menu">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+    </button>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#about">About</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#experience">Experience</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#education">Education</a></li>
+      <li><a class="nav-cta" href="#contact">Contact</a></li>
+    </ul>
+  </div>
+</header>
+
+<!-- ===== Hero ===== -->
+<section class="hero" id="top">
+  <div class="wrap hero-grid">
+    <div>
+      <span class="kicker">
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#F4B400" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M8 12l3 3 5-6"/></svg>
+        Available for Business Analyst roles · United Kingdom
+      </span>
+      <h1>Translating business needs into <span class="accent">technology solutions</span></h1>
+      <p class="tagline">Technical Business Analyst with 7+ years of software engineering delivery and an MSc in Management with Digital Marketing. I sit between stakeholders and development teams — eliciting requirements, analysing processes, and turning business problems into practical, well-specified systems.</p>
+      <div class="hero-actions">
+        <a class="btn btn-gold" href="#projects">View Projects
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+        </a>
+        <a class="btn btn-ghost" href="Femi-Dauda-BA-CV.pdf" target="_blank" rel="noopener">Download CV</a>
+        <a class="btn btn-ghost" href="#contact">Get in Touch</a>
+      </div>
+      <div class="hero-stats">
+        <div class="stat"><b>7+ yrs</b><span>Software engineering &amp; delivery</span></div>
+        <div class="stat"><b>10k+</b><span>Assets managed in deployed systems</span></div>
+        <div class="stat"><b>MSc</b><span>Management with Digital Marketing, UH</span></div>
+      </div>
+    </div>
+    <aside class="profile-card">
+      <div class="avatar">FD</div>
+      <h3>Femi Daniel Dauda</h3>
+      <p class="role">Technical Business Analyst</p>
+      <div class="profile-row">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#0B3C5D" stroke-width="1.8"><path d="M12 21s-7-6.2-7-11a7 7 0 1114 0c0 4.8-7 11-7 11z"/><circle cx="12" cy="10" r="2.6"/></svg>
+        <div><b>Location</b>United Kingdom · Right to work</div>
+      </div>
+      <div class="profile-row">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#0B3C5D" stroke-width="1.8"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg>
+        <div><b>Email</b>olorunfedfd@outlook.com</div>
+      </div>
+      <div class="profile-row">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#0B3C5D" stroke-width="1.8"><path d="M22 16.9v3a2 2 0 01-2.2 2 19.8 19.8 0 01-8.6-3.1 19.5 19.5 0 01-6-6A19.8 19.8 0 012.1 4.2 2 2 0 014.1 2h3a2 2 0 012 1.7c.13.96.36 1.9.7 2.8a2 2 0 01-.45 2.1L8.1 9.9a16 16 0 006 6l1.3-1.3a2 2 0 012.1-.45c.9.34 1.84.57 2.8.7A2 2 0 0122 16.9z"/></svg>
+        <div><b>Phone</b>+44 7823 645604</div>
+      </div>
+      <div class="profile-row">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#0B3C5D" stroke-width="1.8"><path d="M16 8a6 6 0 016 6v7h-4v-7a2 2 0 00-4 0v7h-4V9h4v1.5A6 6 0 0116 8z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
+        <div><b>LinkedIn</b>linkedin.com/in/femi-dauda-971534b5</div>
+      </div>
+      <div class="profile-row">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#0B3C5D" stroke-width="1.8"><path d="M9 19c-4.3 1.4-4.3-2.6-6-3m12 5v-3.5c0-1 .1-1.4-.5-2 2.8-.3 5.5-1.4 5.5-6a4.6 4.6 0 00-1.3-3.2 4.2 4.2 0 00-.1-3.2s-1.1-.3-3.5 1.3a12.3 12.3 0 00-6.2 0C6.5 2.8 5.4 3.1 5.4 3.1a4.2 4.2 0 00-.1 3.2A4.6 4.6 0 004 9.5c0 4.6 2.7 5.7 5.5 6-.6.6-.6 1.2-.5 2V21"/></svg>
+        <div><b>GitHub</b>github.com/daudafd</div>
+      </div>
+    </aside>
+  </div>
+</section>
+
+<!-- ===== About ===== -->
+<section id="about">
+  <div class="wrap">
+    <p class="eyebrow">About Me</p>
+    <h2 class="section-title">A technical foundation, a business focus</h2>
+    <div class="about-grid">
+      <div class="about-text">
+        <p class="lead">I am a business analyst and technology professional with experience eliciting and translating business requirements, analysing processes, and supporting the design and delivery of technology solutions across public-sector and private organisations.</p>
+        <p>My background as a software engineer gives me strong technical fluency: I understand how systems are built, where constraints sit, and how to communicate credibly with development teams. My postgraduate study in Management with Digital Marketing at the University of Hertfordshire adds the organisational, strategic, and customer-side perspective needed to define the right problems before choosing solutions.</p>
+        <p>I am seeking Business Analyst, Business Systems Analyst, or Technical Business Analyst roles where requirements clarity, stakeholder alignment, and evidence-based decisions matter.</p>
+        <div class="pill-list">
+          <span class="pill">Requirements elicitation</span>
+          <span class="pill">Process analysis</span>
+          <span class="pill">Stakeholder communication</span>
+          <span class="pill">Digital transformation</span>
+          <span class="pill">Data &amp; reporting</span>
+          <span class="pill">Systems design</span>
+        </div>
+      </div>
+      <aside class="about-side">
+        <h4>What I bring to a BA team</h4>
+        <div class="fact">
+          <div class="ico"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#0B3C5D" stroke-width="1.8"><path d="M14 2H6a2 2 0 00-2 2v16a2 2 0 002 2h12a2 2 0 002-2V8z"/><path d="M14 2v6h6M9 13h6M9 17h4"/></svg></div>
+          <div><b>Bilingual between business and engineering</b><span>Translating requirements into specifications developers can build, and technical constraints back into business trade-offs.</span></div>
+        </div>
+        <div class="fact">
+          <div class="ico"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#0B3C5D" stroke-width="1.8"><path d="M3 3v18h18"/><path d="M7 15l4-5 3 3 5-7"/></svg></div>
+          <div><b>Evidence-led decisions</b><span>Comfortable with data, reporting, and structured frameworks such as PESTEL and Porter's Five Forces.</span></div>
+        </div>
+        <div class="fact">
+          <div class="ico"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#0B3C5D" stroke-width="1.8"><circle cx="9" cy="8" r="3.2"/><path d="M3.5 20a5.5 5.5 0 0111 0"/><circle cx="17" cy="9" r="2.6"/><path d="M15.5 14.6a5 5 0 015 5.4"/></svg></div>
+          <div><b>Stakeholder-focused</b><span>Public-sector and client-facing experience: banks, FinTech, government ministries and internal teams.</span></div>
+        </div>
+        <div class="fact">
+          <div class="ico"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#0B3C5D" stroke-width="1.8"><path d="M12 2l8 4v6c0 5-3.5 8.5-8 10-4.5-1.5-8-5-8-10V6z"/><path d="M9 12l2 2 4-4"/></svg></div>
+          <div><b>Delivered under real constraints</b><span>Limited budgets, compliance requirements, and tight deadlines — solutions must be practical first, elegant second.</span></div>
+        </div>
+      </aside>
+    </div>
+  </div>
+</section>
+<!-- ===== Skills ===== -->
+<section id="skills">
+  <div class="wrap">
+    <p class="eyebrow">Core Skills</p>
+    <h2 class="section-title">Two skill sets, one working method</h2>
+    <p class="section-lead">Business analysis capabilities grounded in hands-on technical delivery — so requirements I define are feasible, measurable, and buildable.</p>
+    <div class="skills-grid">
+      <div class="skill-card">
+        <h3><span class="ico"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#F4B400" stroke-width="1.8"><path d="M9 11l3 3 8-8"/><path d="M20 12v6a2 2 0 01-2 2H6a2 2 0 01-2-2V6a2 2 0 012-2h9"/></svg></span>Business Analysis</h3>
+        <ul>
+          <li>Requirements elicitation and analysis</li>
+          <li>Business process analysis and improvement</li>
+          <li>Stakeholder communication and liaison</li>
+          <li>Requirements translation and specification</li>
+          <li>Systems analysis and solution design</li>
+          <li>Digital transformation and change enablement</li>
+          <li>Project delivery coordination</li>
+        </ul>
+      </div>
+      <div class="skill-card">
+        <h3><span class="ico"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#F4B400" stroke-width="1.8"><path d="M3 3v18h18"/><path d="M7 14l4-4 3 3 5-6"/></svg></span>Data &amp; Reporting</h3>
+        <ul>
+          <li>SQL / MySQL database querying</li>
+          <li>Excel data analysis</li>
+          <li>Power BI dashboards</li>
+          <li>Crystal Reports operational reporting</li>
+          <li>Revenue and operational data analysis</li>
+        </ul>
+      </div>
+      <div class="skill-card">
+        <h3><span class="ico"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#F4B400" stroke-width="1.8"><path d="M8 6l-6 6 6 6M16 6l6 6-6 6"/></svg></span>Languages &amp; Frameworks</h3>
+        <ul>
+          <li>PHP, Laravel</li>
+          <li>Python, Django</li>
+          <li>JavaScript, TypeScript, React, Node.js</li>
+          <li>HTML, CSS, REST API design and integration</li>
+        </ul>
+      </div>
+      <div class="skill-card">
+        <h3><span class="ico"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#F4B400" stroke-width="1.8"><path d="M17.5 19a4.5 4.5 0 000-9 6 6 0 00-11.5 1.5A3.5 3.5 0 006.5 19z"/></svg></span>Cloud &amp; Infrastructure</h3>
+        <ul>
+          <li>AWS: S3, EC2, Elastic Beanstalk, CodePipeline, CodeBuild, Route 53</li>
+          <li>CI/CD pipelines and Git version control</li>
+          <li>Legacy system migration</li>
+          <li>Agile / Scrum working methods</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== Experience ===== -->
+<section id="experience" style="background:#fff">
+  <div class="wrap">
+    <p class="eyebrow">Professional Experience</p>
+    <h2 class="section-title">From engineering delivery to business analysis</h2>
+    <p class="section-lead">Roles spanning private technology, public-sector digital services, and client delivery — each progressively closer to defining what the business needs, not just how it is built.</p>
+    <div class="tl">
+      <div class="tl-item">
+        <div class="tl-time">Feb 2023 – Aug 2025</div>
+        <div class="tl-axis"><span class="tl-dot"></span></div>
+        <div class="tl-body">
+          <h3>Chief Technology Officer</h3>
+          <p class="meta">Kosibound Information Technology · Nigeria</p>
+          <ul>
+            <li>Worked across business and technical requirements, translating business needs into practical and scalable digital solutions.</li>
+            <li>Analysed user and business requirements and contributed to solution architecture, functional design, and implementation decisions.</li>
+            <li>Coordinated software development activities and communicated requirements and technical considerations with stakeholders and team members.</li>
+            <li>Led the planning, design, and deployment of software solutions for internal and client use; supported testing, deployment, troubleshooting, and continuous improvement.</li>
+            <li>Applied data-driven thinking to product, operational, and technology decisions.</li>
+          </ul>
+        </div>
+      </div>
+      <div class="tl-item">
+        <div class="tl-time">2021 – Feb 2023</div>
+        <div class="tl-axis"><span class="tl-dot"></span></div>
+        <div class="tl-body">
+          <h3>Software Engineer / Business Analysis &amp; ICT Responsibilities</h3>
+          <p class="meta">Ondo State Internal Revenue Service (ODIRS) · Nigeria</p>
+          <ul>
+            <li>Performed business analysis alongside software engineering, focusing on understanding operational processes and translating business needs into technology solutions.</li>
+            <li>Liaised with stakeholders to understand business processes, identify system requirements, and resolve technology-related operational issues.</li>
+            <li>Supported the introduction of POS-based revenue collection, working with major banks, switching companies, FinTech providers, government ministries, and other agencies.</li>
+            <li>Contributed to the implementation of a QR-based asset management system covering 10,000+ assets.</li>
+            <li>Supported digital process improvements, revenue reporting, and operational data analysis; aligned technology solutions with organisational requirements across business and technical teams.</li>
+          </ul>
+        </div>
+      </div>
+      <div class="tl-item">
+        <div class="tl-time">Mar 2019 – 2021</div>
+        <div class="tl-axis"><span class="tl-dot"></span></div>
+        <div class="tl-body">
+          <h3>Software Engineer</h3>
+          <p class="meta">Ondo State Internal Revenue Service (ODIRS) · Nigeria</p>
+          <ul>
+            <li>Analysed user and organisational requirements and translated them into functional software solutions.</li>
+            <li>Worked with internal users and stakeholders to understand system requirements, test solutions, and resolve issues.</li>
+            <li>Developed reporting solutions, including Crystal Reports, to support revenue and operational decision-making.</li>
+            <li>Built and maintained web-based applications using PHP, Laravel, JavaScript, HTML/CSS, MySQL, Python/Django, React, and AWS services.</li>
+          </ul>
+        </div>
+      </div>
+      <div class="tl-item">
+        <div class="tl-time">Mar 2018 – Feb 2019</div>
+        <div class="tl-axis"><span class="tl-dot"></span></div>
+        <div class="tl-body">
+          <h3>Motor Licensing Officer</h3>
+          <p class="meta">Ondo State Internal Revenue Service (ODIRS) · Nigeria</p>
+          <ul>
+            <li>Supported customers with vehicle licensing and related motor-licensing processes.</li>
+            <li>Participated in the introduction of a new motor-licensing software system and communicated operational requirements to software developers.</li>
+            <li>Helped align the system with ODIRS motor-licensing processes and revenue-collection requirements.</li>
+          </ul>
+        </div>
+      </div>
+      <div class="tl-item">
+        <div class="tl-time">Jul 2016 – Jun 2017</div>
+        <div class="tl-axis"><span class="tl-dot"></span></div>
+        <div class="tl-body">
+          <h3>Computer Teacher (NYSC)</h3>
+          <p class="meta">Ndako High School · Nigeria</p>
+          <ul>
+            <li>Taught basic computer studies and supported students in developing practical computer skills; prepared and delivered lessons adapting technical concepts to varying levels of understanding.</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== Projects ===== -->
+<section id="projects">
+  <div class="wrap">
+    <p class="eyebrow">Featured Projects</p>
+    <h2 class="section-title">Evidence of analysis and delivery</h2>
+    <p class="section-lead">University business-analysis and research work alongside deployed software systems — showing both sides of the BA role: understanding the business and delivering technology.</p>
+    <div class="filters" id="filters">
+      <button class="filter-btn active" data-filter="all">All Projects</button>
+      <button class="filter-btn" data-filter="ba">Business &amp; Analysis</button>
+      <button class="filter-btn" data-filter="dev">Software Delivery</button>
+    </div>
+    <div class="projects-grid" id="projectsGrid"></div>
+  </div>
+</section>
+
+<!-- ===== Education & Certifications ===== -->
+<section id="education" style="background:#fff">
+  <div class="wrap">
+    <p class="eyebrow">Education &amp; Certification</p>
+    <h2 class="section-title">Academic foundation and ongoing development</h2>
+    <div class="edu-grid">
+      <div class="edu-col">
+        <h3>Education</h3>
+        <div class="edu-item">
+          <b>MSc Management with Digital Marketing</b>
+          <span class="org">University of Hertfordshire · United Kingdom</span>
+          <span class="dates">Expected Oct 2026</span>
+          <p>Relevant coursework: Strategic Leadership &amp; HRM; Strategic Marketing &amp; Entrepreneurship; Financial Data, Operations &amp; Logistics Analytics; Research for Management Decisions in Digital Marketing.</p>
+        </div>
+        <div class="edu-item">
+          <b>HND Computer Science</b>
+          <span class="org">Rufus Giwa Polytechnic, Owo · Nigeria</span>
+          <span class="dates">Aug 2015</span>
+        </div>
+        <div class="edu-item">
+          <b>ND Computer Science</b>
+          <span class="org">Crown Polytechnic, Ilara-Ekiti · Nigeria</span>
+          <span class="dates">Aug 2013</span>
+        </div>
+      </div>
+      <div class="edu-col">
+        <h3>Certifications &amp; Professional Development</h3>
+        <ul class="cert-list">
+          <li><b>IBM Business Analyst Professional Certificate</b> — Coursera · <span class="cert-note">in progress</span></li>
+          <li><b>Agile Project Management</b></li>
+          <li><b>Full Stack Web Development with React Specialization</b></li>
+          <li><b>DevOps on AWS Specialization</b></li>
+          <li><b>AWS Cloud Technical Essentials</b></li>
+          <li><b>AWS Fundamentals: Addressing Security Risk</b></li>
+          <li><b>Personal Effectiveness &amp; Assertiveness Skills</b></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== Contact ===== -->
+<section class="contact" id="contact">
+  <div class="wrap contact-grid">
+    <div>
+      <p class="eyebrow">Contact</p>
+      <h2 class="section-title">Let's discuss how a business-minded technical analyst can help your team</h2>
+      <p class="section-lead">Open to Business Analyst, Business Systems Analyst, and Technical Business Analyst opportunities in the United Kingdom. Available for internships, graduate schemes, and junior-to-mid BA roles.</p>
+      <div class="contact-actions">
+        <a class="btn btn-gold" href="mailto:olorunfedfd@outlook.com">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg>
+          olorunfedfd@outlook.com
+        </a>
+        <a class="btn btn-ghost" href="https://www.linkedin.com/in/femi-dauda-971534b5/" target="_blank" rel="noopener">LinkedIn Profile</a>
+        <a class="btn btn-ghost" href="https://github.com/daudafd" target="_blank" rel="noopener">GitHub Repositories</a>
+      </div>
+    </div>
+    <div class="contact-card">
+      <a href="mailto:olorunfedfd@outlook.com">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#F4B400" stroke-width="1.8"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg>
+        olorunfedfd@outlook.com
+      </a>
+      <a href="tel:+447823645604">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#F4B400" stroke-width="1.8"><path d="M22 16.9v3a2 2 0 01-2.2 2 19.8 19.8 0 01-8.6-3.1 19.5 19.5 0 01-6-6A19.8 19.8 0 012.1 4.2 2 2 0 014.1 2h3a2 2 0 012 1.7c.13.96.36 1.9.7 2.8a2 2 0 01-.45 2.1L8.1 9.9a16 16 0 006 6l1.3-1.3a2 2 0 012.1-.45c.9.34 1.84.57 2.8.7A2 2 0 0122 16.9z"/></svg>
+        +44 7823 645604
+      </a>
+      <a href="https://www.linkedin.com/in/femi-dauda-971534b5/" target="_blank" rel="noopener">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#F4B400" stroke-width="1.8"><path d="M16 8a6 6 0 016 6v7h-4v-7a2 2 0 00-4 0v7h-4V9h4v1.5A6 6 0 0116 8z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
+        /in/femi-dauda-971534b5
+      </a>
+      <a href="https://github.com/daudafd" target="_blank" rel="noopener">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#F4B400" stroke-width="1.8"><path d="M9 19c-4.3 1.4-4.3-2.6-6-3m12 5v-3.5c0-1 .1-1.4-.5-2 2.8-.3 5.5-1.4 5.5-6a4.6 4.6 0 00-1.3-3.2 4.2 4.2 0 00-.1-3.2s-1.1-.3-3.5 1.3a12.3 12.3 0 00-6.2 0C6.5 2.8 5.4 3.1 5.4 3.1a4.2 4.2 0 00-.1 3.2A4.6 4.6 0 004 9.5c0 4.6 2.7 5.7 5.5 6-.6.6-.6 1.2-.5 2V21"/></svg>
+        github.com/daudafd
+      </a>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">Femi Daniel Dauda · Technical Business Analyst · Portfolio built for Business Analyst applications · United Kingdom</div>
+</footer>
+
+<script>
+const RAW_PROJECTS = [
+  {
+    cat: "ba", catLabel: "Business & Analysis",
+    title: "Aso-ebi Resale Platform — Market & Business Analysis",
+    context: "Strategic Marketing & Entrepreneurship · University of Hertfordshire · Nov 2025",
+    role: "Individual project: market analysis, business model design, technology roadmap",
+    desc: "Identified the gap for a trusted resale channel for pre-loved traditional event attire. Applied PESTEL and Porter's Five Forces, designed a business model and value proposition, and proposed a phased technology roadmap including AI size-matching and escrow payment handling.",
+    tags: ["Market research", "PESTEL", "Porter's Five Forces", "Business modelling", "Value proposition", "Product strategy"]
+  },
+  {
+    cat: "ba", catLabel: "Business & Analysis",
+    title: "Privacy, Trust & Data Value Exchange — UK Fashion E-commerce SMEs",
+    context: "Research Skills for Management Decisions · Group research project · 2026",
+    role: "Technical & business analysis: bridged data-system constraints, GDPR requirements and SME feasibility",
+    desc: "Examined how small fashion e-commerce businesses can build consumer trust and comply with UK GDPR. Evaluated three data-sharing strategies against cost, compliance and scalability, and recommended a phased, low-resource roadmap, presenting findings to tutors and peers.",
+    tags: ["GDPR analysis", "Requirements prioritisation", "Evidence review", "Stakeholder presentation", "Risk assessment"]
+  },
+  {
+    cat: "dev", catLabel: "Software Delivery",
+    title: "ODIRS Asset Management System (AMS)",
+    context: "Deployed system · Ondo State Internal Revenue Service",
+    role: "Requirements support, development and reporting across a QR-based asset register",
+    desc: "Admin dashboard tracking buildings, vehicles, furniture, equipment, and electronics across 10,000+ assets, with category summaries and a recently-added items register. Translated operational asset-tracking needs into a usable internal web system.",
+    tags: ["PHP / Laravel", "MySQL", "Dashboard reporting", "Requirements gathering", "Internal tooling"],
+    links: [{ label: "Code: asset-management", url: "https://github.com/daudafd/asset-management" }]
+  },
+  {
+    cat: "dev", catLabel: "Software Delivery",
+    title: "OSYN 2023 Online Voting System",
+    context: "Deployed system · osynelection.com.ng",
+    role: "Development: voter registration, vote recording and results dashboard",
+    desc: "Digitalised an organisation election with registered-voter and vote-count dashboards (218 registered voters, 202 votes recorded), user management and secure admin access.",
+    tags: ["PHP", "MySQL", "Access control", "Dashboard reporting", "Process digitisation"],
+    links: [{ label: "Code: Online-Voting-System", url: "https://github.com/daudafd/Online-Voting-System" }]
+  },
+  {
+    cat: "dev", catLabel: "Software Delivery",
+    title: "ODIRS Revenue Collection & Login System",
+    context: "Deployed system · Ondo State Internal Revenue Service",
+    role: "Development and stakeholder liaison with banks, switching companies and FinTech providers",
+    desc: "Secure operator login and workflow supporting POS-based revenue collection, working across government and commercial partners to align technical delivery with revenue-collection requirements and compliance needs.",
+    tags: ["Stakeholder liaison", "Third-party integration", "Compliance awareness", "Workflow support"],
+    links: [{ label: "Related: Paystack payment integration", url: "https://github.com/daudafd/PaystackPaymentApp" }]
+  },
+  {
+    cat: "dev", catLabel: "Software Delivery",
+    title: "Streaming Interface — Movie Browse & Favourites (React)",
+    context: "Front-end project · GitHub portfolio",
+    role: "Front-end build: browsing, search and favourites interaction",
+    desc: "Responsive streaming-style interface with content rows, search, and a favourites feature, demonstrating component-based front-end development and user-flow thinking.",
+    tags: ["React", "JavaScript", "CSS", "User experience", "Component design"],
+    links: [{ label: "Code: django-netflix-clone", url: "https://github.com/daudafd/django-netflix-clone" }]
+  },
+  {
+    cat: "dev", catLabel: "Software Delivery",
+    title: "Fifi's Cuisine Bistro — Food Ordering Website",
+    context: "Client-facing web project",
+    role: "Design and build: menu display, cart and order flow",
+    desc: "Responsive restaurant site with homepage, menu, cart and contact sections, converting a simple food-service business into an online ordering presence.",
+    tags: ["Responsive design", "User flow", "Web development", "Client delivery"],
+    links: [{ label: "Code: foodorderingphp", url: "https://github.com/daudafd/foodorderingphp" }]
+  },
+  {
+    cat: "dev", catLabel: "Software Delivery",
+    title: "Service Business Marketing Site — Keith Home Touch",
+    context: "Client website project",
+    role: "Front-end structure and content layout",
+    desc: "Marketing website for an interior and cleaning services business, with hero messaging, navigation to services and projects, and clear contact conversion points.",
+    tags: ["Content layout", "Responsive design", "Business website", "Client delivery"]
+  },
+  {
+    cat: "dev", catLabel: "Software Delivery",
+    title: "Kosistore — Full-Stack Storefront (Frontend + API)",
+    context: "GitHub portfolio · Kosibound",
+    role: "Full-stack build: TypeScript storefront UI with Python service backend",
+    desc: "Storefront project separated into a TypeScript/React frontend and a Python API backend, demonstrating how presentation and service layers are defined, connected, and maintained separately.",
+    tags: ["TypeScript", "React", "Python", "REST API", "Full-stack"],
+    links: [
+      { label: "Code: kosistore-web", url: "https://github.com/daudafd/kosistore-web" },
+      { label: "Code: kosistore-api", url: "https://github.com/daudafd/kosistore-api" }
+    ]
+  },
+  {
+    cat: "dev", catLabel: "Software Delivery",
+    title: "Elderly Care Management System",
+    context: "GitHub portfolio · JavaScript",
+    role: "Development of user-facing care-system workflows",
+    desc: "Web application supporting elderly-care use cases, with user-facing workflows and record handling; built to be clear and usable for non-technical staff.",
+    tags: ["JavaScript", "Web application", "User workflows", "Data handling"],
+    links: [{ label: "Code: ElderlyCareSystem", url: "https://github.com/daudafd/ElderlyCareSystem" }]
+  }
+];
+
+const grid = document.getElementById('projectsGrid');
+function renderProjects(filter) {
+  grid.innerHTML = RAW_PROJECTS
+    .filter(p => filter === 'all' || p.cat === filter)
+    .map(p => `
+      <article class="project-card">
+        <div class="project-top">
+          <span class="cat-tag ${p.cat === 'ba' ? 'cat-ba' : 'cat-dev'}">${p.catLabel}</span>
+        </div>
+        <h3>${p.title}</h3>
+        <p class="project-meta">${p.context}</p>
+        <p>${p.desc}</p>
+        <p class="project-meta">My role: ${p.role}</p>
+        <div class="tag-row">${p.tags.map(t => `<span>${t}</span>`).join('')}</div>
+        ${p.links && p.links.length ? `<div class="project-links">${p.links.map(l => `<a href="${l.url}" target="_blank" rel="noopener">${l.label} →</a>`).join('')}</div>` : ''}
+      </article>`).join('');
+}
+renderProjects('all');
+document.getElementById('filters').addEventListener('click', e => {
+  const btn = e.target.closest('.filter-btn');
+  if (!btn) return;
+  document.querySelectorAll('.filter-btn').forEach(b => b.classList.remove('active'));
+  btn.classList.add('active');
+  renderProjects(btn.dataset.filter);
+});
+
+const toggle = document.getElementById('navToggle');
+const links = document.getElementById('navLinks');
+toggle.addEventListener('click', () => links.classList.toggle('open'));
+links.addEventListener('click', e => { if (e.target.tagName === 'A') links.classList.remove('open'); });
+</script>
+</body>
+</html>
